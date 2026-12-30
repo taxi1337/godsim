@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/miracle_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rain"
+display_name = "Rain"
+description = "Relieve thirst and make nearby food supplies grow."
+effect = 1
+mana_cost = 22.0
+belief_required = 15.0
+cooldown = 7.0
+radius = 270.0
+color = Color(0.3, 0.65, 1.0, 1)

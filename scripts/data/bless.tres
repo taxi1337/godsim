@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/miracle_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bless"
+display_name = "Bless"
+description = "Restore nearby villagers and strengthen their faith."
+effect = 0
+mana_cost = 12.0
+belief_required = 0.0
+cooldown = 2.0
+radius = 155.0
+color = Color(0.35, 0.95, 0.65, 1)
